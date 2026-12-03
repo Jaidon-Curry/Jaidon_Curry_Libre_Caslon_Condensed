@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: "Libre Caslon Condensed", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    
+}
+
+#one {
+background-color: #EAE3AF;
+height: 120vh;
+}
+
+@media screen and (max-width: 767px){
+#one {
+  background-color: #EAE3AF;
+  height: 90vh; 
+}
+}
+
+#one ul {
+   display: flex;
+  justify-content: space-around;
+  list-style-type: none;
+  text-align: center;
+}
+
+#one li {
+  display: inline;
+  padding-right: 50px;
+    font-size: clamp(1em, 23vw, 1em);
+    width: 40%;
+    font-weight: 900;
+}
+
+#one a {
+  color: #593c39;
+  text-decoration: none;
+}
+
+#one h1 {
+  font-size: clamp(6.5em, 15vw, 30em);
+  text-align: center; 
+  color: #593c39;
+  margin: 0px;
+}
+
+
+
+.container {
+margin-left: auto;
+margin-right: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 40px;
+width: 80%;
+padding: 20px;
+margin-top: 10px;
+}
+
+.luffy img {
+  /* Prevent the image from overflowing its parent container */
+  max-inline-size: 100%;
+  
+  /* Maintain the inherent aspect ratio while resizing */
+  block-size: auto; 
+  
+  /* Remove the default baseline inline spacing underneath the image */
+  display: block; 
+
+}
+
+.nameoffont{
+  font-size: clamp(3em, 5vw, 10em);
+  text-align: center; 
+  color: #593c39;
+  margin-top: 10px;
+}
+
+.backtotop {
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: white;
+  text-align: center;
+  position: fixed;
+  bottom: 10%;
+  right: 10%;
+  padding: 2px;
+}
+
+.backtotop a {
+    scroll-behavior: smooth;
+}
+
+#two h2{
+  text-align: center;
+  font-size: 3em;
+}
+
+#two {
+  height: 80vh;
+  background-image: url(images/onepiecesleeping.png);
+  background-position: bottom right;
+  background-repeat: no-repeat;
+  background-size: 50%;
+}
+
+.container2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  height: 80vh;
+}
+
+.uppercase {
+  font-size: 2em;
+  letter-spacing: 5px;
+}
+
+.lowercase {
+  font-size: 2em;
+  letter-spacing: 5px;
+}
+.numbers {
+  font-size: 2em;
+  letter-spacing: 5px;
+}
+.special-characters {
+  font-size: 2em;
+  letter-spacing: 5px;
+}
+
+.comic {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap on smaller screens */
+  gap: 1rem;
+}
+
+.comic img {
+  flex: 0 1 0;       /* Forces equal width distribution */
+  min-width: -5;      /* Allows shrinking below intrinsic image width */
+  width: 100%;
+  object-fit: cover; /* Crops cleanly instead of stretching */
+}
+
+
+
+#three {
+  background-color: #EAE3AF;
+  height: 100vh; 
+}
+
+@media screen and (max-width: 767px){
+#three {
+  background-color: #EAE3AF;
+  height: 60vh; 
+}
+}
+
+#three h2{
+  text-align: center;
+  font-size: 3em;
+}
+.container6 {
+  display: flex;
+  justify-content: flex-start;
+
+}
+
+.container3 {
+  width: 70%;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: clamp(4em, 10vw, 5em);
+  margin-top: 10%;
+}
+
+.dizzy {
+  justify-content: flex-start;
+  flex-basis: 100%;
+  height: 0;
+}
+
+.gamble {
+  justify-content: flex-end;
+    flex-basis: 100%;
+  height: 0;
+}
+
+.hustle {
+  justify-content: flex-start;
+    flex-basis: 100%;
+  height: 0;
+}
+
+.restful {
+  justify-content: flex-end;
+    flex-basis: 100%;
+  height: 0;
+}
+#four {
+ height: 60vh;
+}
+
+#four h2 {
+  text-align: center;
+  font-size: 3em;
+}
+
+.container4 {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: space-around;
+  gap: 50px;
+  align-items: center;
+  height: 60vh;
+}
+
+#five h2 {
+  text-align: center;
+  font-size: 3em;
+}
+
+#five {
+  height: 60vh;
+  background-color: #EAE3AF;
+
+}
+
+.container5 {
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: space-around;
+  gap: 50px;
+  align-items: center;
+  height: 40vh;
+}
+
+.line-break {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
